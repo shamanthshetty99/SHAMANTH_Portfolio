@@ -1,0 +1,6 @@
+{
+  "name": "Shamanth Shetty Portfolio",
+  "description": "A fully animated, high-performance, production-ready portfolio website for Shamanth Shetty, featuring project show cases, an interactive AI coding assistant, tech stack visualization, professional experience, and contact forms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
